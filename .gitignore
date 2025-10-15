@@ -1,0 +1,7 @@
+# Vivado project generated folders
+TP2_UART.cache/
+TP2_UART.runs/
+TP2_UART.sim/
+
+# Python virtual environment
+.venv/
